@@ -47,7 +47,7 @@ Interface simple, moderne et responsive adaptée à tous les écrans.
 
 ## Architecture du projet
 
-```text
+
 src/
 ├── api/
 │   ├── supabase.js
